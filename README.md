@@ -46,7 +46,7 @@ C++ | Python | SQL | SQLite | HTML | CSS | JavaScript | PyTorch | CNN | Logisim 
 
 [8-bit ALU Design](https://github.com/Rony60031/alu-8bit-logisim) - 8-bit Arithmetic Logic Unit designed using Logisim Evolution.
 
-[Traffic Light Controller](#) - Project planned.
+[Traffic Light Controller](https://github.com/Rony60031/traffic-light-controller) - Four-way intersection traffic light controller designed in Logisim Evolution using a 4-bit counter, combinational logic, and Python verification.
 
 [Simple CPU Design](#) - Project planned.
 
