@@ -30,7 +30,6 @@ C++ | Python | SQL | SQLite | HTML | CSS | JavaScript | PyTorch | CNN | Logisim 
 
 [Inventory Management System](https://github.com/Rony60031/inventory-management-system) - Python and SQLite inventory tracking.
 
-[Online Voting System](#) - Project planned.
 
 ### Artificial Intelligence and Deep Learning
 
@@ -47,8 +46,6 @@ C++ | Python | SQL | SQLite | HTML | CSS | JavaScript | PyTorch | CNN | Logisim 
 [8-bit ALU Design](https://github.com/Rony60031/alu-8bit-logisim) - 8-bit Arithmetic Logic Unit designed using Logisim Evolution.
 
 [Traffic Light Controller](https://github.com/Rony60031/traffic-light-controller) - Four-way intersection traffic light controller designed in Logisim Evolution using a 4-bit counter, combinational logic, and Python verification.
-
-[Simple CPU Design](#) - Project planned.
 
 [Network Topology Design](https://github.com/Rony60031/Star-Topology-Network-Design) - Cisco Packet Tracer-based Star Topology LAN design with IPv4 configuration, network connectivity testing, and documentation.
 
