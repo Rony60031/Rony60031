@@ -50,7 +50,7 @@ C++ | Python | SQL | SQLite | HTML | CSS | JavaScript | PyTorch | CNN | Logisim 
 
 [Simple CPU Design](#) - Project planned.
 
-[Network Topology Design](#) - Cisco Packet Tracer project.
+[Network Topology Design](https://github.com/Rony60031/Star-Topology-Network-Design) - Cisco Packet Tracer-based Star Topology LAN design with IPv4 configuration, network connectivity testing, and documentation.
 
 ## Contact
 
