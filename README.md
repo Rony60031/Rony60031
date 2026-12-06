@@ -9,7 +9,7 @@ I'm an undergraduate Computer Science and Technology student at **Southwest Petr
 
 🔗 **Live Website:** [https://rony60031.github.io/personal-portfolio/](https://rony60031.github.io/personal-portfolio/)
 
-[My Personal Portfolio](https://github.com/Rony60031/personal-portfolio)
+### [My Personal Portfolio](https://github.com/Rony60031/personal-portfolio)
 
 **Explore my portfolio website to learn more about me, my technical skills, projects, and academic journey.**
 
