@@ -13,7 +13,6 @@ I'm an undergraduate Computer Science and Technology student at **Southwest Petr
 
 **Explore my portfolio website to learn more about me, my technical skills, projects, and academic journey.**
 
-\<p align="center">   \<a href="[https://rony60031.github.io/personal-portfolio/](https://rony60031.github.io/personal-portfolio/)">     \<img src="[https://img.shields.io/badge/OPEN_MY_PORTFOLIO-Visit_Now-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/OPEN_MY_PORTFOLIO-Visit_Now-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Visit My Portfolio"/>   \</a> \</p>
 
 🔗 **Live Website:** [https://rony60031.github.io/personal-portfolio/](https://rony60031.github.io/personal-portfolio/)
 
