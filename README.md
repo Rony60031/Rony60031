@@ -4,9 +4,6 @@
 
 I'm an undergraduate Computer Science and Technology student at **Southwest Petroleum University, China**. I enjoy building practical projects, exploring new technologies, and developing my skills in Artificial Intelligence and Software Development.
 
-\
-
-
 ---
 
 ## 🌐 My Personal Portfolio — Featured Project
