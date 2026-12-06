@@ -37,6 +37,8 @@ C++ | Python | SQL | SQLite | HTML | CSS | JavaScript | PyTorch | CNN | Logisim 
 
 [MNIST Handwritten Digit Recognition](https://github.com/Rony60031/MNIST_Handwritten_Digit_Recognition) - CNN-based handwritten digit recognition using PyTorch. Test accuracy: 98.91%.
 
+[Face Mask Classification](https://github.com/Rony60031/Face-Mask-Classification) - CNN-based face mask classification using PyTorch, with Logistic Regression baseline, model evaluation, error analysis and background sensitivity testing. Test accuracy: 94.85%.
+
 ### Database Systems
 
 [SQL Student Database Management](https://github.com/Rony60031/SQL-Student-Database-Management) - SQL Server, T-SQL, database design, views, joins and queries.
