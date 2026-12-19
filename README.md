@@ -3,6 +3,7 @@
 ### Computer Science & Technology Student | AI & Machine Learning Enthusiast
 
 I'm an undergraduate Computer Science and Technology student at **Southwest Petroleum University, China**. I enjoy building practical projects, exploring new technologies, and developing my skills in Artificial Intelligence and Software Development.
+
 ---
 
 ### 🌐 My Personal Portfolio — Featured Project
@@ -25,17 +26,23 @@ I'm an undergraduate Computer Science and Technology student at **Southwest Petr
 
 ## 🛠️ Technical Skills
 
-| Category           | Technologies                                                 |
-| ------------------ | ------------------------------------------------------------ |
-| Programming        | C, C++, Python, Java, PHP                                    |
-| AI & Deep Learning | PyTorch, CNN, Machine Learning                               |
-| Database           | SQL, SQLite, MariaDB                                         |
-| Web Development    | HTML, CSS, JavaScript                                        |
-| Tools              | Git, GitHub, VS Code, Logisim Evolution, Cisco Packet Tracer |
+| Category | Technologies |
+|---|---|
+| Programming | C, C++, Python, Java, PHP |
+| AI & Deep Learning | PyTorch, CNN, Machine Learning |
+| Database | SQL, SQLite, MariaDB |
+| Web Development | HTML, CSS, JavaScript |
+| Tools | Git, GitHub, VS Code, Logisim Evolution, Cisco Packet Tracer |
 
 ---
 
 ## 🤖 Artificial Intelligence & Deep Learning
+
+### [YOLOv8n Vehicle Detection using UA-DETRAC](https://github.com/Rony60031/yolov8n-vehicle-detection-ua-detrac)
+
+YOLOv8n-based four-class vehicle detection using PyTorch, with model evaluation, robustness testing, and Grad-CAM interpretability analysis.
+
+**Test mAP@0.5: 78.31%**
 
 ### [Face Mask Classification](https://github.com/Rony60031/Face-Mask-Classification)
 
@@ -83,11 +90,11 @@ CNN-based cat and dog image classification using PyTorch.
 
 ## 📊 GitHub Overview
 
-17 projects across AI/ML, software development, database systems, and computer architecture.
+18 projects across AI/ML, software development, database systems, and computer architecture.
 
 ## 📫 Contact
 
-- **Email:** [ia.rony35@gmail.com](mailto\:ia.rony35@gmail.com)
+- **Email:** [ia.rony35@gmail.com](mailto:ia.rony35@gmail.com)
 - **GitHub:** [https://github.com/Rony60031](https://github.com/Rony60031)
 - **Portfolio:** [https://rony60031.github.io/personal-portfolio/](https://rony60031.github.io/personal-portfolio/)
 
